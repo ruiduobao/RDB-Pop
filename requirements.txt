@@ -1,0 +1,14 @@
+# RDB-Pop V11 production pipeline dependencies
+# Tested with Python 3.9 (conda env geopanadas_rasterio_env)
+numpy==1.26.4
+pandas==2.3.1
+rasterio==1.4.3
+geopandas==1.0.1
+scikit-learn==1.6.0
+xgboost==2.1.4
+lightgbm==4.6.0
+scipy==1.13.1
+matplotlib==3.9.4
+joblib>=1.3
+# GDAL command-line tools (gdalwarp, gdaladdo, gdal_translate) are required
+# in the environment's Library/bin — install via conda: conda install -c conda-forge gdal

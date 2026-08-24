@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 数据与产物（不随代码仓库分发）
+*.tif
+*.tif.ovr
+*.vrt
+*.npz
+*.npy
+*.parquet
+*.gpkg
+*.csv.bak
+models/
+data/
+logs/
+reports/
+intermediate/
+anchor_years/
+annual_density/
+annual_population/
+annual_difference/
+results30/
+stage30_out/
+stage30_src/
+static30/
+stage5/
+stage5_clcd/
+diag30/
+diag30_bak_old/
+fix/
+manifests/
+vec/
+
+# 环境与配置
+.env
+*.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Word 锁文件
+~$*.docx
